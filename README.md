@@ -1,6 +1,6 @@
-# Getting Started with Create React App
+# RetailPro - Complex React Retail Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A comprehensive e-commerce platform built with React, TypeScript, and Material-UI featuring advanced membership systems, rewards programs, and user management.
 
 ## Available Scripts
 
